@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>미국주식 양도소득세 계산기 | 250만원 공제·22% 3초 계산 - Taxly</title>
+<title>미국주식 양도소득세 계산기 | 250만원 공제·22% 3초 계산 - Taxstudy</title>
 <meta name="description" content="미국주식·해외주식 양도소득세를 무료로 계산하세요. 연 250만원 기본공제, 손익통산, 매수·매도 환율과 수수료를 반영해 20%+2% 예상 세금과 절세 금액까지 바로 확인할 수 있습니다.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="author" content="Taxly">
+<meta name="author" content="Taxstudy">
 <meta name="theme-color" content="#3d5afe" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://ass-tech-ai.github.io/US-stock-tax-calculator/">
 
 <!-- Open Graph / 공유 미리보기 -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Taxly">
+<meta property="og:site_name" content="Taxstudy">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="미국주식 양도소득세 계산기 · 250만원 공제·22% 바로 계산">
 <meta property="og:description" content="종목별 매매 내역을 넣으면 환율·수수료까지 반영해 예상 양도소득세와 절세 금액을 계산합니다. 2026년 귀속분 무료 계산.">
@@ -23,7 +23,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="미국주식 양도소득세 계산기 - 250만원 공제 · 22% 세금 · 손익통산">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="미국주식 양도소득세 계산기 · Taxly">
+<meta name="twitter:title" content="미국주식 양도소득세 계산기 · Taxstudy">
 <meta name="twitter:description" content="250만원 기본공제와 손익통산을 반영한 해외주식 양도소득세 계산기.">
 <meta name="twitter:image" content="https://ass-tech-ai.github.io/US-stock-tax-calculator/og.png">
 
@@ -31,7 +31,7 @@
 
 <!-- 저장된 테마를 화면을 그리기 전에 적용해 깜빡임(FOUC)을 막습니다 -->
 <script>
-(function(){try{var t=localStorage.getItem('taxly-theme');document.documentElement.setAttribute('data-theme',(t==='dark'||t==='light')?t:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));}catch(e){}})();
+(function(){try{var t=localStorage.getItem('taxstudy-theme');document.documentElement.setAttribute('data-theme',(t==='dark'||t==='light')?t:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));}catch(e){}})();
 </script>
 
 <style>
@@ -526,9 +526,9 @@ details.qa .a p:last-child{margin:0}
 
 <header class="site-head">
   <div class="wrap site-head__in">
-    <a class="brand" href="/" aria-label="Taxly 홈">
+    <a class="brand" href="/" aria-label="Taxstudy 홈">
       <span class="brand__mark" aria-hidden="true">₩</span>
-      <span>Taxly<span class="brand__sub"> 택슬리</span></span>
+      <span>Taxstudy</span>
     </a>
     <nav class="site-nav" aria-label="주요 메뉴">
       <a href="#calculator">계산기</a>
@@ -958,7 +958,7 @@ details.qa .a p:last-child{margin:0}
 <footer class="site-foot">
   <div class="wrap">
     <div class="site-foot__in">
-      <span>© 2026 Taxly. 모든 계산은 브라우저에서만 이루어집니다.</span>
+      <span>© 2026 Taxstudy. 모든 계산은 브라우저에서만 이루어집니다.</span>
       <nav aria-label="푸터 메뉴">
         <a href="#calculator">계산기</a>
         <a href="#how">계산 원리</a>
@@ -1126,7 +1126,7 @@ details.qa .a p:last-child{margin:0}
     themeBtn.setAttribute('aria-label', dark ? '라이트 모드로 전환' : '다크 모드로 전환');
   }
   try {
-    var saved = localStorage.getItem('taxly-theme');
+    var saved = localStorage.getItem('taxstudy-theme');
     if (saved === 'dark' || saved === 'light') root.setAttribute('data-theme', saved);
     else root.setAttribute('data-theme', prefersDark() ? 'dark' : 'light');
   } catch (e) {
@@ -1136,7 +1136,7 @@ details.qa .a p:last-child{margin:0}
   themeBtn.addEventListener('click', function () {
     var next = currentDark() ? 'light' : 'dark';
     root.setAttribute('data-theme', next);
-    try { localStorage.setItem('taxly-theme', next); } catch (e) {}
+    try { localStorage.setItem('taxstudy-theme', next); } catch (e) {}
     paintThemeBtn();
   });
 
@@ -1595,7 +1595,7 @@ details.qa .a p:last-child{margin:0}
   function summaryText() {
     var tx = last.tax;
     return [
-      '[미국주식 양도소득세 계산 · Taxly]',
+      '[미국주식 양도소득세 계산 · Taxstudy]',
       '양도소득금액(손익통산): ' + fmtSigned(last.pnl),
       '기본공제: -2,500,000원',
       '과세표준: ' + fmtWon(tx.taxable),
@@ -1642,7 +1642,7 @@ details.qa .a p:last-child{margin:0}
   loadExample();
 
   // 테스트용 노출 (Node/quickjs 검증에서 사용)
-  window.__TAXLY__ = { calcTax: calcTax, calcRow: calcRow, num: num, group: group, EXEMPT: EXEMPT };
+  window.__TAXSTUDY__ = { calcTax: calcTax, calcRow: calcRow, num: num, group: group, EXEMPT: EXEMPT };
 })();
 </script>
 </body>

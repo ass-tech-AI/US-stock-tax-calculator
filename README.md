@@ -1,4 +1,4 @@
-# 미국주식 양도소득세 계산기 (Taxly)
+# 미국주식 양도소득세 계산기 (Taxstudy)
 
 **배포 주소:** https://ass-tech-ai.github.io/US-stock-tax-calculator/  
 **저장소:** https://github.com/ass-tech-AI/US-stock-tax-calculator
@@ -115,7 +115,7 @@ python3 test-calc.py
 
 ## 7. 손보기 좋은 부분
 
-- 브랜드명: `<title>`, `.brand`, 푸터의 `Taxly` (원하는 이름으로 일괄 변경)
+- 브랜드명: `<title>`, `.brand`, 푸터의 `Taxstudy` (원하는 이름으로 일괄 변경)
 - 색상: `:root` 의 `--accent` 계열 변수 (라이트/다크 각각)
 - 예시 데이터: `EXAMPLE` 배열과 `loadExample()` 안의 간편 모드 값
 - 첫 화면을 빈 상태로 두려면 `loadExample()` 호출을 `clearAll()` 로 바꾸면 됩니다.
