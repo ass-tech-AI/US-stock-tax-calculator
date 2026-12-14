@@ -177,8 +177,8 @@ img,svg{display:block;max-width:100%}
 /* =========================================================
    Hero
    ========================================================= */
-.hero{padding:44px 0 8px}
-@media (max-width:560px){ .hero{padding:28px 0 4px} }
+.hero{padding-top:44px;padding-bottom:8px}
+@media (max-width:560px){ .hero{padding-top:28px;padding-bottom:4px} }
 .eyebrow{
   display:inline-flex;align-items:center;gap:8px;
   padding:5px 12px;border-radius:999px;
@@ -512,7 +512,11 @@ details.qa .a p:last-child{margin:0}
 
 /* 좌측 정렬 표 (설명형 2~3열) */
 table.data.left th,table.data.left td{text-align:left;vertical-align:top}
-table.data.left{min-width:460px}
+table.data.left{min-width:440px}
+table.data.two{min-width:0}
+
+/* 상단 고정 헤더에 소제목이 가리지 않도록 */
+section[id],article[id],[id]{scroll-margin-top:76px}
 
 /* Footer */
 .site-foot{margin-top:44px;padding:26px 0 40px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
@@ -879,7 +883,7 @@ table.data.left{min-width:460px}
         <h3>2. 2026년 귀속 — 12월 마지막 주 일정</h3>
         <p>2026년은 12월 25일(금)이 미국 증시 휴장, 12월 24일(목)은 조기 폐장이어서 연말 결제 일정이 평소보다 빠듯합니다.</p>
         <div class="table-scroll">
-          <table class="data left">
+          <table class="data left two">
             <thead><tr><th scope="col">일자</th><th scope="col">결제·귀속</th></tr></thead>
             <tbody>
               <tr><td>12월 24일(목)</td><td>미국 증시 조기 폐장 · 12월 25일(금) 성탄절 휴장</td></tr>
