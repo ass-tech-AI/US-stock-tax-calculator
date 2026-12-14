@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K5DT6KV8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>서비스 소개 | Taxstudy — 미국주식 양도소득세 계산기</title>
+<meta name="description" content="Taxstudy는 미국주식·해외주식 양도소득세를 로그인 없이 브라우저에서 계산하는 무료 도구입니다. 서비스 목적, 계산 기준과 근거, 데이터 정확성, 하지 않는 일을 안내합니다.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Taxstudy">
+<meta name="theme-color" content="#3d5afe" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://ass-tech-ai.github.io/US-stock-tax-calculator/about.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%233d5afe'/%3E%3Ctext x='50' y='70' font-size='58' text-anchor='middle' fill='white' font-family='sans-serif'%3E%EC%9B%90%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Taxstudy">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="서비스 소개 | Taxstudy">
+<meta property="og:description" content="로그인·계좌 연동 없이 내 기기에서만 계산하는 해외주식 양도소득세 계산기. 계산 기준과 한계를 함께 안내합니다.">
+<meta property="og:url" content="https://ass-tech-ai.github.io/US-stock-tax-calculator/about.html">
+<meta property="og:image" content="https://ass-tech-ai.github.io/US-stock-tax-calculator/og.png?v=taxstudy">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="legal.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="index.html" aria-label="Taxstudy 계산기 홈">
+      <span class="brand__mark" aria-hidden="true">₩</span>
+      <span>Taxstudy</span>
+    </a>
+    <a class="back" href="index.html">← 계산기로 돌아가기</a>
+  </div>
+</header>
+
+<main class="wrap doc">
+
+  <span class="eyebrow">서비스 소개</span>
+  <h1>Taxstudy — 해외주식 세금을 직접 확인하는 계산기</h1>
+  <p class="doc__lead">
+    미국주식·해외주식 매매차익에 붙는 양도소득세를, <b>로그인도 계좌 연동도 없이</b> 내 기기 안에서만 계산합니다.
+    5월 신고를 앞두고 “내가 세금을 얼마 내게 될까”를 확인하는 가장 빠른 방법으로 만들었습니다.
+  </p>
+  <p class="doc__meta">운영: Taxstudy · 최초 공개 2026년 12월 13일 · 최종 업데이트 2026년 12월 14일</p>
+
+  <article class="card">
+
+    <h2>1. 무엇을 하는 사이트인가요</h2>
+    <p>
+      한국 거주자가 해외 증시에서 주식을 팔아 이익을 내면, 1년 동안의 매매 손익을 합쳐 <b>250만 원</b>을 공제한 뒤 <b>22%</b>
+      (양도소득세 20% + 개인지방소득세 2%)를 냅니다. Taxstudy는 이 계산을 몇 번의 입력으로 끝내 주는 무료 도구입니다.
+    </p>
+    <div class="grid">
+      <div class="mini">
+        <h3>두 가지 계산 방식</h3>
+        <p>총 실현손익만 넣는 ‘간편 계산’과, 종목별 매수·매도 단가와 환율·수수료를 넣는 ‘종목별 정밀 계산’</p>
+      </div>
+      <div class="mini">
+        <h3>손익통산과 공제</h3>
+        <p>이익과 손실을 합산한 양도소득금액, 250만 원 기본공제 사용률, 과세표준과 예상 세액을 한눈에</p>
+      </div>
+      <div class="mini">
+        <h3>절세 시뮬레이터</h3>
+        <p>연말에 손실을 얼마나 확정하면 세금이 얼마나 줄어드는지 미리 계산(세금 0원까지 필요한 금액 표시)</p>
+      </div>
+      <div class="mini">
+        <h3>기록과 보관</h3>
+        <p>결과를 복사하거나 PDF로 인쇄해 신고 준비 자료로 보관. 입력값은 서버로 전송되지 않습니다</p>
+      </div>
+    </div>
+
+    <h2>2. 왜 만들었나요</h2>
+    <p>
+      해외주식 세금은 계산식이 어려워서보다, <b>기준이 여러 개로 갈라져 있어서</b> 헷갈립니다.
+      체결일이 아니라 결제일로 연도가 갈리고, 매수·매도 환율을 각각 적용하고, 손실은 다음 해로 넘어가지 않습니다.
+      증권사 계산보조자료를 받아 보기 전에는 대략의 금액조차 가늠하기 어렵습니다.
+    </p>
+    <p>
+      Taxstudy는 그 계산을 직접 해 볼 수 있게 만들고, 함께 읽을 수 있는 <b>핵심 정리·연말 체크포인트·5월 신고 안내</b>를
+      한 페이지에 담았습니다. 유료 결제나 회원가입 없이 누구나 쓸 수 있습니다.
+    </p>
+
+    <h2>3. 계산 기준과 근거</h2>
+    <ul>
+      <li><b>과세 대상</b> — 국내 거주자의 해외 상장주식(ETF·ETN 포함) 양도차익. 국내주식과 달리 대주주 요건이 없습니다.</li>
+      <li><b>손익통산</b> — 같은 해(1월 1일~12월 31일 결제분) 매매 손익끼리 합산, 이월 불가(소득세법 제98조·제102조 등).</li>
+      <li><b>기본공제</b> — 연 250만 원, 사람당 1회(국내 대주주·비상장주식 양도소득과 합산).</li>
+      <li><b>세율</b> — 과세표준의 20% + 개인지방소득세 10% = 22%.</li>
+      <li><b>환율</b> — 매수·매도 각각의 결제일 기준환율(국세청 신고 안내).</li>
+      <li><b>필요경비</b> — 해외거래 수수료, SEC fee 등 취득·양도에 직접 든 비용.</li>
+      <li><b>신고</b> — 다음 해 5월 1일~31일 확정신고(해외주식은 예정신고 없음), 개인지방소득세는 2개월 뒤.</li>
+    </ul>
+    <p class="small">
+      기준 확인 시점: 2026년 12월. 소득세법·지방세법과 국세청 안내를 참고했으며, 세법 개정이나 예규 변경으로 내용이 달라질 수 있습니다.
+    </p>
+
+    <h2>4. 데이터 정확성에 대해</h2>
+    <p>
+      계산 로직은 공제 경계(250만 원·251만 원), 세율 구간, 손익통산, 환율·수수료 반영, 미완성 입력 제외 등
+      40여 개의 검증 케이스로 확인했습니다. 그럼에도 이 사이트의 결과는 <b>예상값</b>입니다.
+    </p>
+    <ul>
+      <li>증권사별 산출 기준(평균단가법·선입선출법 등)에 따라 취득가액과 손익이 달라질 수 있습니다.</li>
+      <li>외국납부세액공제, 해외 상장 중소기업 주식 10% 특례, 국내주식과의 통산, 배당소득, 분납·가산세는 반영하지 않습니다.</li>
+      <li>실제 신고는 증권사의 ‘양도소득금액 계산보조자료’와 홈택스 모의계산을 기준으로 확인하세요.</li>
+    </ul>
+
+    <h2>5. 하지 않는 일</h2>
+    <ul>
+      <li>세무·법률 자문이나 세무 대리를 하지 않습니다(「세무사법」상 세무 대리·상담에 해당하지 않습니다).</li>
+      <li>특정 종목·증권사·금융상품을 추천하거나 매매를 권유하지 않습니다.</li>
+      <li>로그인·계좌 연동을 요구하지 않고, 이용자의 거래 내역을 수집·저장하지 않습니다.</li>
+      <li>“무조건 환급”, “100% 절세 보장”처럼 결과를 단정하는 표현을 쓰지 않습니다.</li>
+    </ul>
+    <div class="note">
+      계산 결과를 근거로 한 신고·납부와 투자 판단의 최종 책임은 이용자 본인에게 있습니다.
+      정확한 신고가 필요하면 세무사 등 전문가와 상담하세요. 자세한 내용은 <a href="index.html#disclaimer">이용안내·면책고지</a>에 있습니다.
+    </div>
+
+    <h2>6. 운영 방식</h2>
+    <ul>
+      <li><b>무료</b> — 모든 기능을 무료로 제공합니다. 유료 결제나 구독이 없습니다.</li>
+      <li><b>광고</b> — 서버·도메인 유지 비용은 Google AdSense 등 제3자 광고 수익으로 충당할 예정입니다. 광고와 콘텐츠는 구분해 표시합니다.</li>
+      <li><b>개인정보</b> — 입력값은 브라우저 안에서만 처리되고, 접속 통계와 광고 쿠키만 사용합니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에 있습니다.</li>
+    </ul>
+
+    <h2>7. 업데이트 기록</h2>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th scope="col">날짜</th><th scope="col">내용</th></tr></thead>
+        <tbody>
+          <tr><td>2026-12-14</td><td>세금 가이드·연말 손익통산 마감 안내·5월 신고 절차 보강, 면책 고지 블록 추가, 개인정보처리방침·서비스 소개 페이지 신설</td></tr>
+          <tr><td>2026-12-13</td><td>미국주식 양도소득세 계산기 최초 공개(간편·정밀 계산, 절세 시뮬레이터, FAQ)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>8. 문의</h2>
+    <p>
+      계산 결과가 이상하거나, 안내 내용 중 사실과 다른 부분을 발견하셨다면 알려 주세요. 확인 후 반영하겠습니다.
+      공개 게시판이므로 개인정보(계좌번호·주민등록번호 등)는 적지 마세요.
+    </p>
+    <ul>
+      <li><b>문의</b>: <a href="https://github.com/ass-tech-AI/US-stock-tax-calculator/issues" target="_blank" rel="noopener noreferrer">GitHub 저장소 이슈</a></li>
+      <li><b>계산기</b>: <a href="index.html">미국주식 양도소득세 계산기 바로 가기</a></li>
+    </ul>
+
+  </article>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="in">
+      <span>© 2026 Taxstudy</span>
+      <nav aria-label="푸터 메뉴">
+        <a href="index.html">계산기</a>
+        <a href="about.html">서비스 소개</a>
+        <a href="index.html#disclaimer">이용안내·면책고지</a>
+        <a href="privacy.html">개인정보처리방침</a>
+      </nav>
+    </div>
+    <p class="fine">
+      Taxstudy의 계산기와 안내는 일반적인 정보 제공을 목적으로 하며, 세무사법상 세무 대리·세무 상담이나 개별 세무 자문이 아닙니다.
+      최종 신고 책임은 이용자 본인에게 있습니다.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

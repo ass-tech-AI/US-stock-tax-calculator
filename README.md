@@ -8,13 +8,20 @@
 
 ```
 us-stock-tax-calculator/
-├── index.html     ← 배포할 페이지 (CSS/JS/구조화 데이터 모두 내장, 약 84KB)
+├── index.html     ← 계산기 페이지 (CSS/JS/구조화 데이터 모두 내장)
+├── about.html     ← 서비스 소개
+├── privacy.html   ← 개인정보처리방침
+├── legal.css      ← about/privacy 공용 스타일
 ├── og.png         ← 공유 미리보기 이미지 (1200×630)
 ├── robots.txt     ← 검색 로봇 안내
-├── sitemap.xml    ← 검색엔진 제출용 사이트맵
+├── sitemap.xml    ← 검색엔진 제출용 사이트맵 (3개 URL)
 ├── test-calc.py   ← 계산 로직 자동 검증 (quickjs)
 └── README.md      ← 이 문서
 ```
+
+애드센스 심사용 페이지 구성: 계산기 본문 아래에 **세금 가이드·연말 손익통산 마감·5월 신고 절차·FAQ·면책 고지**를 두었고,
+푸터에서 `about.html`(서비스 소개)·`privacy.html`(개인정보처리방침)·`#disclaimer`(이용안내·면책고지)로 연결됩니다.
+세 페이지 모두 상단에 같은 Google 태그(`GTM-K5DT6KV8`)가 들어 있습니다.
 
 ## 1. 미리보기
 
