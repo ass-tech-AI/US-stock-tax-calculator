@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ass-tech-ai.github.io/us-stock-tax-calculator/sitemap.xml
+Sitemap: https://ass-tech-ai.github.io/US-stock-tax-calculator/sitemap.xml

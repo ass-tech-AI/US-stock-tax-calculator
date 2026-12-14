@@ -1,7 +1,7 @@
 # 미국주식 양도소득세 계산기 (Taxly)
 
-**배포 주소:** https://ass-tech-ai.github.io/us-stock-tax-calculator/  
-**저장소:** https://github.com/ass-tech-AI/us-stock-tax-calculator
+**배포 주소:** https://ass-tech-ai.github.io/US-stock-tax-calculator/  
+**저장소:** https://github.com/ass-tech-AI/US-stock-tax-calculator
 
 단일 HTML 파일로 만든 해외주식 양도소득세 계산기입니다. 외부 CDN·폰트·라이브러리 의존성이 없어
 파일 하나만 올리면 바로 동작합니다.
@@ -41,7 +41,7 @@ us-stock-tax-calculator/
 
 ## 3. 주소가 바뀌었을 때 고칠 곳
 
-현재 주소(`https://ass-tech-ai.github.io/us-stock-tax-calculator/`)가 이미 들어가 있습니다.
+현재 주소(`https://ass-tech-ai.github.io/US-stock-tax-calculator/`)가 이미 들어가 있습니다.
 커스텀 도메인을 연결하면 `index.html` 과 `sitemap.xml`, `robots.txt` 에서 아래를 바꿔 주세요.
 
 | 위치 | 내용 |
