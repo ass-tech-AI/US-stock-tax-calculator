@@ -132,6 +132,18 @@ th,td{padding:10px 13px;text-align:left;vertical-align:top;border-bottom:1px sol
 thead th{background:var(--surface-2);font-size:12.5px;color:var(--muted);font-weight:800}
 tbody tr:last-child td{border-bottom:0}
 
+/* 좁은 화면에서는 표를 세로 카드로 펌칩니다 */
+@media (max-width:640px){
+  .table-scroll:has(table.stack){border:0;border-radius:0;overflow:visible}
+  table.stack{min-width:0}
+  table.stack thead{display:none}
+  table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:auto}
+  table.stack tr{border:1px solid var(--border);border-radius:12px;padding:8px 0;margin-bottom:10px;background:var(--surface)}
+  table.stack td{border:0;padding:4px 14px}
+  table.stack td:first-child{font-weight:900;font-size:13px;color:var(--accent-ink)}
+  table.stack td[data-label]::before{content:attr(data-label) " · ";font-size:11.5px;font-weight:800;color:var(--muted)}
+}
+
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
 @media (max-width:640px){ .grid{grid-template-columns:1fr} }
 .mini{padding:14px 16px;border:1px solid var(--border);border-radius:14px;background:var(--surface-2)}
